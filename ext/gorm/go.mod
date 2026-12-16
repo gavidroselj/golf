@@ -1,6 +1,6 @@
 module github.com/gavidroselj/golf/ext/gorm
 
-go 1.27.3
+go 1.27.5
 
 require (
 	github.com/gavidroselj/golf v1.0.0
