@@ -3,7 +3,7 @@ module github.com/gavidroselj/golf
 go 1.27.5
 
 require (
-	github.com/buger/jsonparser v1.6.1
+	github.com/buger/jsonparser v1.7.0
 	github.com/stretchr/testify v1.12.1
 	golang.org/x/crypto v0.62.0
 )
